@@ -4,7 +4,7 @@ Projeto final desenvolvido para a disciplina de **Desenvolvimento Web (2026)**, 
 
 ## 🌐 Acesso ao Projeto (GitHub Pages)
 
-🔗 **Acesse o portfólio online:** [COLE AQUI O LINK DO SEU GITHUB PAGES]
+🔗 **Acesse o portfólio online:** (https://gabriellaraujo-rgb.github.io/portifolio-final/)
 
 ## 🚀 Funcionalidades
 
